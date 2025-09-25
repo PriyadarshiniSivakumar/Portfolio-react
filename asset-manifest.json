@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/Portfolio-react/static/css/main.9ab267e5.css",
+    "main.js": "/Portfolio-react/static/js/main.774fde69.js",
+    "static/media/Resume (2).pdf": "/Portfolio-react/static/media/Resume (2).018d17c87c18572c4a83.pdf",
+    "static/media/priya1.jpg": "/Portfolio-react/static/media/priya1.dadf54e9fc3644ac9bc3.jpg",
+    "static/media/priya2.jpg": "/Portfolio-react/static/media/priya2.cce23545d1c9abf57204.jpg",
+    "static/media/todolistimg.jpg": "/Portfolio-react/static/media/todolistimg.b43616be7aebdec56471.jpg",
+    "static/media/basicwebimg.jpg": "/Portfolio-react/static/media/basicwebimg.c01d6659158e04b0a024.jpg",
+    "static/media/chennaihouseimg.jpg": "/Portfolio-react/static/media/chennaihouseimg.8575e1f08ef32016e10b.jpg",
+    "static/media/diceimg.jpg": "/Portfolio-react/static/media/diceimg.518a4fdbb96441c27909.jpg",
+    "index.html": "/Portfolio-react/index.html",
+    "main.9ab267e5.css.map": "/Portfolio-react/static/css/main.9ab267e5.css.map",
+    "main.774fde69.js.map": "/Portfolio-react/static/js/main.774fde69.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9ab267e5.css",
+    "static/js/main.774fde69.js"
+  ]
+}
